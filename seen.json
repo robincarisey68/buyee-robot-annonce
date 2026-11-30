@@ -1,7 +1,5 @@
 {
 "vues": [
-"mercari:m86640106928",
-"mercari:m82675925513",
 "mercari:m81598310854",
 "mercari:m75976952327",
 "mercari:m67835763211",
@@ -19999,7 +19997,9 @@
 "mercari:m76218549498",
 "mercari:m72617966522",
 "mercari:m76583231717",
-"mercari:m55386989759"
+"mercari:m55386989759",
+"mercari:m77752612304",
+"mercari:m29303980120"
 ],
 "echecs_daffilee": 0,
 "alerte_envoyee": false,
