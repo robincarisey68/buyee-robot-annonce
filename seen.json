@@ -1,12 +1,5 @@
 {
 "vues": [
-"yahoo:z746901628",
-"yahoo:z746900312",
-"yahoo:z746898148",
-"yahoo:z746893600",
-"yahoo:z746885564",
-"yahoo:z746868956",
-"yahoo:z746866526",
 "yahoo:z746844360",
 "yahoo:z746843358",
 "yahoo:z746841184",
@@ -19999,7 +19992,14 @@
 "yahoo:z757493784",
 "yahoo:z757492642",
 "yahoo:z757491480",
-"yahoo:z757490372"
+"yahoo:z757490372",
+"yahoo:z757494138",
+"yahoo:z757496044",
+"yahoo:z757495956",
+"yahoo:z757495000",
+"yahoo:z757494874",
+"yahoo:z757493954",
+"mercari:2JWmYceAzXzNNyBrwsnJur"
 ],
 "echecs_daffilee": 0,
 "alerte_envoyee": false,
